@@ -7,7 +7,7 @@
       "location" : "https://github.com/kasianov-mikhail/scout",
       "state" : {
         "branch" : "main",
-        "revision" : "cd4145f66b7fd5d4e53b185d7ace65d4280709f5"
+        "revision" : "257bdf36720d00a831a9116fd867691d14467cc5"
       }
     },
     {
@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/kasianov-mikhail/scout-db.git",
       "state" : {
-        "revision" : "0efa6203cfb580532dc068f24760c02e4b0574d8",
-        "version" : "0.5.1"
+        "revision" : "9be248c968606a4857761e5930b50da482103759",
+        "version" : "0.5.2"
       }
     },
     {
